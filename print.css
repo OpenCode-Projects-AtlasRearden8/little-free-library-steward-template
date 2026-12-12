@@ -1,0 +1,82 @@
+/* Print stylesheet for Little Free Library template */
+@media print {
+  * {
+    background: transparent !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    font-size: 11pt;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+  }
+
+  .site-header,
+  .quick-links,
+  .site-footer {
+    display: none;
+  }
+
+  main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .info-card {
+    border: 1px solid #000000;
+    border-radius: 0;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    page-break-inside: avoid;
+    background: transparent;
+  }
+
+  .info-card h2 {
+    color: #000000;
+    font-size: 13pt;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 0.25rem;
+    page-break-after: avoid;
+  }
+
+  .info-card p,
+  .info-card li,
+  .info-card td,
+  .info-card th {
+    font-size: 10.5pt;
+  }
+
+  .note {
+    color: #333333 !important;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  th,
+  td {
+    border: 1px solid #000000;
+    padding: 0.4rem;
+    background: transparent !important;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 85%;
+    color: #333333;
+  }
+
+  a[href^="#"]:after {
+    content: "";
+  }
+}

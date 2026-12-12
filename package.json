@@ -1,0 +1,9 @@
+{
+  "name": "little-free-library-steward-template",
+  "version": "1.0.0",
+  "description": "Static HTML/CSS template for Little Free Library stewards",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
